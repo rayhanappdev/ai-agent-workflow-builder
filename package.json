@@ -1,0 +1,25 @@
+{
+  "author": "Md Rabbi Rayhan",
+  "description": "AgentDesk BD - AI Agent Workflow Builder. Build custom AI agents, run them step by step with real local tools, and track every run. Works fully offline in demo mode, no API key needed.",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai-agent",
+    "agent-workflow",
+    "workflow-builder",
+    "nodejs",
+    "javascript",
+    "bangladesh"
+  ],
+  "license": "MIT",
+  "main": "backend/server.js",
+  "name": "ai-agent-workflow-builder",
+  "scripts": {
+    "dev": "node --watch backend/server.js",
+    "start": "node backend/server.js",
+    "test": "node --test \"backend/tests/*.test.js\""
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}
