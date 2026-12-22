@@ -1,0 +1,1 @@
+{"description":"Vanilla JavaScript SPA for AgentDesk BD. Served as static files by the backend; no build step.","name":"agentdesk-bd-frontend","private":true,"type":"module"}
